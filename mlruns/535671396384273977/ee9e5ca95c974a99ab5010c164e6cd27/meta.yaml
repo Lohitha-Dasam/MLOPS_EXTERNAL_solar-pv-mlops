@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/lohit/OneDrive/Desktop/MLOPS EXTERNAL/solar-pv-mlops/mlruns/535671396384273977/ee9e5ca95c974a99ab5010c164e6cd27/artifacts
+end_time: 1796636699980
+entry_point_name: ''
+experiment_id: '535671396384273977'
+lifecycle_stage: active
+run_id: ee9e5ca95c974a99ab5010c164e6cd27
+run_name: v1_Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796636694984
+status: 3
+tags: []
+user_id: lohit

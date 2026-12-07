@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/lohit/OneDrive/Desktop/MLOPS EXTERNAL/solar-pv-mlops/mlruns/535671396384273977/7e2273b33f7e453d9ce1a2265ade6496/artifacts
+end_time: 1796636793703
+entry_point_name: ''
+experiment_id: '535671396384273977'
+lifecycle_stage: active
+run_id: 7e2273b33f7e453d9ce1a2265ade6496
+run_name: v1_GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796636793668
+status: 3
+tags: []
+user_id: lohit

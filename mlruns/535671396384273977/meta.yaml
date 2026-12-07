@@ -1,0 +1,9 @@
+artifact_location: file:C:/Users/lohit/OneDrive/Desktop/MLOPS EXTERNAL/solar-pv-mlops/mlruns/535671396384273977
+creation_time: 1796636293905
+effective_trace_archival_retention: null
+experiment_id: '535671396384273977'
+last_update_time: 1796636293905
+lifecycle_stage: active
+name: Solar_PV_Power_Prediction
+trace_location: null
+workspace: default

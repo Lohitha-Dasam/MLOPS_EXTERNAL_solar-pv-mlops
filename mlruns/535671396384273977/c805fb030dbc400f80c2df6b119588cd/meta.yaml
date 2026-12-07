@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/lohit/OneDrive/Desktop/MLOPS EXTERNAL/solar-pv-mlops/mlruns/535671396384273977/c805fb030dbc400f80c2df6b119588cd/artifacts
+end_time: 1796636703026
+entry_point_name: ''
+experiment_id: '535671396384273977'
+lifecycle_stage: active
+run_id: c805fb030dbc400f80c2df6b119588cd
+run_name: v1_RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796636699985
+status: 4
+tags: []
+user_id: lohit

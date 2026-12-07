@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/lohit/OneDrive/Desktop/MLOPS EXTERNAL/solar-pv-mlops/mlruns/535671396384273977/models/m-172c17c6513b4c1ab79ad83f08145c80/artifacts
+creation_timestamp: 1796636695058
+experiment_id: '535671396384273977'
+last_updated_timestamp: 1796636699976
+model_id: m-172c17c6513b4c1ab79ad83f08145c80
+model_type: null
+name: model
+source_run_id: ee9e5ca95c974a99ab5010c164e6cd27
+status: 2
+status_message: null
